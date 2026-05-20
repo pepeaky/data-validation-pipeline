@@ -1,0 +1,39 @@
+{
+  "rules": [
+    {
+      "name": "not_null",
+      "type": "not_null",
+      "columns": ["id", "email", "created_at"]
+    },
+    {
+      "name": "valid_email",
+      "type": "regex",
+      "column": "email",
+      "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$"
+    },
+    {
+      "name": "positive_amount",
+      "type": "range",
+      "column": "amount",
+      "min": 0,
+      "max": 1000000
+    },
+    {
+      "name": "valid_status",
+      "type": "enum",
+      "column": "status",
+      "allowed": ["active", "inactive", "pending"]
+    },
+    {
+      "name": "unique_id",
+      "type": "unique",
+      "column": "id"
+    },
+    {
+      "name": "date_not_future",
+      "type": "date_max",
+      "column": "created_at",
+      "max": "today"
+    }
+  ]
+}

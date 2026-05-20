@@ -1,0 +1,4 @@
+id,email,amount,status,created_at
+1,alice@example.com,150.00,active,2025-01-15
+2,bob@example.com,250.50,pending,2025-03-20
+3,charlie@example.com,0.00,inactive,2025-06-01
